@@ -341,6 +341,13 @@ return [
             'text' => 'Products',
             'url' => 'product/list',
             'icon' => 'fas fa-fw fa-box',
+            'active' => ['product*'],
+        ],
+        [
+            'text' => 'Categories',
+            'url' => 'category/',
+            'icon' => 'fas fa-fw fa-box',
+            'active' => ['category*'],
         ],
         ['header' => 'account_settings'],
         [

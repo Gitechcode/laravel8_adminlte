@@ -37,7 +37,7 @@
                             {{Session::get('success')}}
                         </div>
                     @endif
-                    <form action="" method="post" action="{{ route('products.update', $oneItem->id) }}">
+                    <form method="post" action="{{ route('products.update', $oneItem->id) }}">
                         <!-- CROSS Site Request Forgery Protection -->
                         @csrf
                         <div class="form-group">
